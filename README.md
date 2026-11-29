@@ -22,7 +22,7 @@ To update, install over the existing version. Cards, images, categories and lear
 - Search, filters, a sortable table and flashcard practice.
 - Excel `.xlsx` and `.xls`, CSV and pasted-table import with column matching and duplicate detection; Excel export.
 - Centred card rows, incremental loading that keeps the scroll position and a **Back to top** button.
-- Local storage and offline use, with no account or subscription required. This version has no AI assistant.
+- Local storage and offline use, with no account or subscription required.
 
 ## Screenshots
 
@@ -53,7 +53,7 @@ The interface uses C# and WPF. Microsoft Edge is used only for a one-time transf
 
 ## Version 1.3
 
-Version 1.3 fixes six issues in the application without AI:
+Version 1.3 includes six fixes and refinements:
 
 - Years and other numbers at the end of example sentences stay together.
 - Translations use black text in card details and PNG exports.
