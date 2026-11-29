@@ -42,6 +42,6 @@ Contact: systemfolder.dev@gmail.com
 
 Example rows split on actual line breaks, preserving years, integers and decimals. Card and example translations are black in details and PNG output. Closing details or cancelling an edit preserves the existing list; saving restores the scroll position and the loaded pages. Table edits preserve scrolling, selection and sorting. PNG export embeds attached images, with readable fallbacks for missing or damaged files. One click opens the original-resolution image, with 100% and fit-to-window controls. Section and topic tags share one wrapping horizontal row.
 
-This release continues version 1.2 without AI. Its executable, installation identity and data location remain compatible with 1.2. AI Classic remains a separate application branch and shares the existing collection.
+This release keeps installation and data storage compatible with version 1.2. Existing collections, attachments, categories and learning progress are retained.
 
-Validation: 124 checks passed against the application extracted from the finished installer: 25 functional, 48 interface, 23 targeted fixes, 14 upgrade, and 14 branding/shortcut checks. Tests include preservation of 1.2 executable/configuration backups and attachment bytes, and absence of AI engine/assistant classes. Test data is synthetic and isolated from the working collection. The PNG with an attached image was visually inspected.
+Validation: 124 checks passed against the application extracted from the finished installer: 25 functional, 48 interface, 23 targeted fixes, 14 upgrade, and 14 branding/shortcut checks. Tests use isolated folders and synthetic data. The PNG with an attached image was visually inspected.
