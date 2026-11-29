@@ -102,21 +102,6 @@ Version 1.3.x data opens unchanged. Version 1.3.8 and older cannot open a `board
 
 If saving a board fails, a message explains why and the board stays open with your changes.
 
-## Screenshots
-
-The existing screenshots show the card interface from version 1.3; they do not include the new board blocks in version 1.4.0.
-
-<table>
-<tr>
-<td width="50%"><strong>Cards and filters</strong><br><img src="screenshots/01-cards.png" alt="Vocabulary Database cards and filters"></td>
-<td width="50%"><strong>Card details</strong><br><img src="screenshots/02-details.png" alt="Vocabulary Database card details"></td>
-</tr>
-<tr>
-<td width="50%"><strong>Card editor</strong><br><img src="screenshots/03-editor.png" alt="Vocabulary Database card editor"></td>
-<td width="50%"><strong>Flashcards</strong><br><img src="screenshots/05-flashcards.png" alt="Vocabulary Database flashcard practice"></td>
-</tr>
-</table>
-
 ## Contact
 
 Questions, feedback or bug reports: [systemfolder.dev@gmail.com](mailto:systemfolder.dev@gmail.com).
