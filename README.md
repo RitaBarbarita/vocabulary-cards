@@ -102,6 +102,10 @@ Version 1.3.x data opens unchanged. Version 1.3.8 and older cannot open a `board
 
 If saving a board fails, a message explains why and the board stays open with your changes.
 
+## License
+
+Released under the [MIT License](./LICENSE).
+
 ## Contact
 
 Questions, feedback or bug reports: [systemfolder.dev@gmail.com](mailto:systemfolder.dev@gmail.com).
