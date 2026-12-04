@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>Vocabulary-Database-Setup-1.4.0</AssemblyName>
+    <RootNamespace>Vocab</RootNamespace>
+    <StartupObject>Vocab.Install</StartupObject>
+    <ApplicationIcon>..\Resources\app.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DefineConstants Condition="'$(SelfTests)' == 'true'">$(DefineConstants);SELF_TESTS</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The window chrome and settings code is shared with the app. -->
+    <Compile Include="..\Vocab\Retro.cs;..\Vocab\RetroWindow.cs;..\Vocab\SquareMeter.cs;..\Vocab\AppInfo.cs" />
+    <Compile Include="..\Tests\InstallerTests.cs" Condition="'$(SelfTests)' == 'true'" />
+    <EmbeddedResource Include="..\Resources\Theme.xaml" LogicalName="Theme.xaml" />
+    <EmbeddedResource Include="..\Resources\Icons\*.png" LogicalName="Icons.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="uninstall.cmd" LogicalName="Package.Uninstall" />
+    <EmbeddedResource Include="App.config" LogicalName="Package.Config" />
+    <EmbeddedResource Include="..\Resources\app-icon.png" LogicalName="Package.Icon" />
+    <EmbeddedResource Include="..\Resources\app.ico" LogicalName="Package.IconIco" />
+  </ItemGroup>
+
+  <!-- The app is built first and its .exe is embedded as Package.App. -->
+  <ItemGroup>
+    <ProjectReference Include="..\VocabularyDatabase.csproj" ReferenceOutputAssembly="false" OutputItemType="AppPackage" />
+  </ItemGroup>
+  <Target Name="EmbedApp" AfterTargets="ResolveProjectReferences" BeforeTargets="PrepareResources">
+    <ItemGroup>
+      <EmbeddedResource Include="@(AppPackage)" LogicalName="Package.App" />
+    </ItemGroup>
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+
+</Project>
