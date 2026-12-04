@@ -11,7 +11,7 @@ Current version: **1.4.0** — see the [changelog](./native/CHANGELOG.md).
 
 ## Installation
 
-1. Download [Vocabulary-Database-Setup-1.4.0.exe](https://github.com/RitaBarbarita/vocabulary-cards/raw/refs/heads/main/Vocabulary-Database-Setup-1.4.0.exe) from the repository.
+1. Download `Vocabulary-Database-Setup-1.4.0.exe` from the [latest release](https://github.com/RitaBarbarita/vocabulary-cards/releases/latest).
 2. Run the installer. It installs to `%LOCALAPPDATA%\Programs\Vocabulary Database` and does not require administrator rights. An existing `English Vocab DB` folder from an older version is reused.
 3. Open **Vocabulary Database**.
 
