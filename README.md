@@ -2,8 +2,6 @@
 
 A Windows desktop app for collecting words and phrases and studying them: a card database, flashcards and study boards. Classic Windows look; works offline and requires no account.
 
-Current version: **1.4.0** — see the [changelog](./native/CHANGELOG.md).
-
 ## Requirements
 
 - Windows 10 or 11
@@ -11,13 +9,13 @@ Current version: **1.4.0** — see the [changelog](./native/CHANGELOG.md).
 
 ## Installation
 
-1. Download `Vocabulary-Database-Setup-1.4.0.exe` from the [latest release](https://github.com/RitaBarbarita/vocabulary-cards/releases/latest).
-2. Run the installer. It installs to `%LOCALAPPDATA%\Programs\Vocabulary Database` and does not require administrator rights. An existing `English Vocab DB` folder from an older version is reused.
+1. Download the installer (`Vocabulary-Database-Setup-<version>.exe`) from the [latest release](https://github.com/RitaBarbarita/vocabulary-cards/releases/latest).
+2. Run the installer. It installs to `%LOCALAPPDATA%\Programs\Vocabulary Database` and does not require administrator rights. An existing `English Vocab DB` folder from an earlier installation is reused.
 3. Open **Vocabulary Database**.
 
 The installer is not code-signed, so Windows SmartScreen may warn about an unknown publisher. Run it only if you downloaded it from this repository.
 
-To update, run the installer over the old version. The previous app is moved to a `Backups` folder beside it; your cards, boards and pictures are kept. Before the first start, version 1.4.0 also makes and verifies a separate data backup.
+To update, run the installer over the old version. The previous app is moved to a `Backups` folder beside it; your cards, boards and pictures are kept. Before the first start after an update, the app also makes and verifies a separate data backup.
 
 ## Where your data lives
 
@@ -96,9 +94,9 @@ Choose **Database → Import database (.zip)...** to restore an archive. The app
 
 ## Compatibility and recovery
 
-Before its first start, version 1.4.0 copies the existing data to `NativeData\Backups\before-1.4` and verifies the copy with SHA-256. If verification fails, the app does not open or change the data. To restore manually, close the app and copy the files from that backup folder into `NativeData`.
+Before its first start after an update, the app copies the existing data to `NativeData\Backups\before-1.4` and verifies the copy with SHA-256. If verification fails, the app does not open or change the data. To restore manually, close the app and copy the files from that backup folder into `NativeData`.
 
-Version 1.3.x data opens unchanged. Version 1.3.8 and older cannot open a `boards.json` containing Table or Mind map blocks; the file remains intact. Older versions ignore highlights, links, icons and arrow styles and remove them if the board is saved there. Update every app installation that uses the same data folder.
+Data from earlier versions opens unchanged. Older installations cannot open a `boards.json` containing Table or Mind map blocks; the file remains intact. They also ignore highlights, links, icons and arrow styles and remove them if the board is saved there. Update every app installation that uses the same data folder.
 
 If saving a board fails, a message explains why and the board stays open with your changes.
 
